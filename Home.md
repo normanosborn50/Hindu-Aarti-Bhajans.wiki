@@ -1,3 +1,4 @@
+![](http://articles.pubarticles.com/member/user_img/201704/25/73141493118422.jpg)
 Welcome to [Hindu Bhakti Bhajans](http://hindubhaktibhajans.com), one of the finest destinations for exclusive Devotional content such as [Aarti Songs](http://hindubhaktibhajans.com/category/aarti/), Hindi Bhakti Songs and Hindi Devotional Bhajans.
 
 In Hindu worship, music is gift to gods. We all heard about the lord Krishna and his fate lover Meera, a woman who gave up worldly ways to pen Hindu Devotional Bhajans about Krishna, believed to be a human incarnation of the god Vishnu. Meera sung so many bhajans in Hindu workship for Lord Krishna. 
